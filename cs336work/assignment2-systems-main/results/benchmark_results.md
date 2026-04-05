@@ -1,0 +1,3 @@
+| timestamp           | tag           | model_size   | mode    | device   |   batch_size |   context_length |   vocab_size |   warmup_steps |   timing_steps | data_split   |   max_bytes |   mean_ms |   std_ms |   min_ms |   max_ms |
+|:--------------------|:--------------|:-------------|:--------|:---------|-------------:|-----------------:|-------------:|---------------:|---------------:|:-------------|------------:|----------:|---------:|---------:|---------:|
+| 2026-03-19 16:18:44 | md_bench_test | small        | forward | cuda     |            1 |               64 |        10000 |              1 |              3 | valid        |      300000 |    29.456 |  4.61743 |  25.3688 |  34.4647 |

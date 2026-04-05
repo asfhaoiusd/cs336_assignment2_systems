@@ -1,0 +1,13 @@
+# 本地虚拟环境（勿提交）
+.venv_cs336/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 编辑器 / 系统
+.DS_Store
+*.swp
